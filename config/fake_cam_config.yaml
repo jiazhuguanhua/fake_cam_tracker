@@ -1,0 +1,39 @@
+# Fake Cam Tracker 配置文件
+
+# 发布频率 (Hz)
+publish_rate: 10.0
+
+# 模拟模式配置
+# mode: "center" - 发布画面中心坐标
+# mode: "offset" - 发布中心偏移坐标（上下左右偏移）
+# mode: "random" - 在中心附近随机偏移
+simulation_mode: "center"
+
+# 画面中心坐标配置
+image_center_x: 320
+image_center_y: 240
+
+# 偏移模式参数（当 mode="offset" 时使用）
+offset_x: 20  # x方向偏移像素
+offset_y: 20  # y方向偏移像素
+offset_direction: "right"  # 可选: "left", "right", "up", "down", "cycle"
+
+# 随机模式参数（当 mode="random" 时使用）
+random_range_x: 20  # x方向随机范围
+random_range_y: 20  # y方向随机范围
+
+# Ball检测模拟参数（control=1时）
+ball_detection:
+  enabled: true
+  default_num: 1  # 默认检测到的球数量
+
+# Car检测模拟参数（control=2时）
+car_detection:
+  enabled: true
+  default_num: 3  # 默认检测到的车数量
+  spacing_x: 100  # 车辆之间的x间距
+  spacing_y: 50   # 车辆之间的y间距
+
+# 系统状态
+system_ok: true
+in_gripper: false
